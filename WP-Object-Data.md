@@ -40,3 +40,5 @@ meta_input
 post_content_filtered
 import_id
 ```
+
+**Note:** tags_input is strange in that it only accepts a comma-delimited string of tag names or an array of tag names (string). If tag IDs are used, the ID will be used as the name of a new tag, most likely creating a new tag like "9."
