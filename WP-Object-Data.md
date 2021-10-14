@@ -3,11 +3,10 @@
 
 These fields are available when using `get_post()`.
 
-`
-[ID] =>
+```[ID] =>
 [post_author] =>
 [post_date] => 
-    [post_date_gmt] => 
+[post_date_gmt] => 
     [post_content] => 
     [post_title] => 
     [post_excerpt] => 
@@ -27,4 +26,4 @@ These fields are available when using `get_post()`.
     [post_type] =>
     [post_mime_type] => 
     [comment_count] =>
-    [filter] =>`
+    [filter] =>```
