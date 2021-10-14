@@ -1,7 +1,7 @@
 
 # Post object data
 
-These fields are available when using `get_post()`.
+The following are the fields for the WP_Post object. These are the fields available when calling `get_post()` or using WP_Query.
 
 ```
 [ID] =>
