@@ -27,3 +27,14 @@ These fields are available when using `get_post()`.
     [post_mime_type] => 
     [comment_count] =>
     [filter] =>```
+
+When using `wp_insert_post()` there are actually a few additional fields available. They are:
+
+```
+post_category
+tags_input
+tax_input
+meta_input
+post_content_filtered
+import_id
+```
