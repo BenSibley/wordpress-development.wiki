@@ -3,7 +3,8 @@
 
 These fields are available when using `get_post()`.
 
-```[ID] =>
+```
+[ID] =>
 [post_author] =>
 [post_date] => 
 [post_date_gmt] => 
@@ -26,7 +27,8 @@ These fields are available when using `get_post()`.
     [post_type] =>
     [post_mime_type] => 
     [comment_count] =>
-    [filter] =>```
+[filter] =>
+```
 
 When using `wp_insert_post()` there are actually a few additional fields available. They are:
 
